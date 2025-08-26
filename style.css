@@ -298,3 +298,49 @@ ul a  {
   border: 1px solid rgb(150, 150, 150);
   border-radius: 5px;
 }
+
+
+
+/* ================= Responsive Design ================= */
+@media (max-width: 992px) {
+  .nav-search {
+    width: 70%;
+  }
+  .box {
+    width: 45%; /* 2 items per row on tablet */
+  }
+}
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 10px;
+  }
+  .nav-search {
+    width: 90%;
+    margin-top: 10px;
+  }
+  .panel-ops {
+    display: none; /* hide extra links */
+  }
+}
+@media (max-width: 600px) {
+  .box {
+    width: 90%; /* 1 item per row on mobile */
+  }
+  .hero-section {
+    height: 200px;
+    background-position: center;
+  }
+  .hero-msg {
+    font-size: 0.9rem;
+  }
+  .foot-panel2 {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 20px 0;
+  }
+}
+
+
